@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUGX Gaming</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #007BFF, #0056b3);
+      color: white;
+      padding: 40px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 30px;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .sign-in {
+      background-color: #ff4d5a;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 50px;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero-text span {
+      color: #ff4d5a;
+    }
+
+    .hero-text p {
+      margin: 20px 0;
+      font-size: 1rem;
+    }
+
+    .search-bar {
+      display: flex;
+      margin-top: 20px;
+    }
+
+    .search-bar input {
+      padding: 10px;
+      border-radius: 20px 0 0 20px;
+      border: none;
+      width: 200px;
+    }
+
+    .search-bar button {
+      padding: 10px 20px;
+      background-color: #ff4d5a;
+      border: none;
+      border-radius: 0 20px 20px 0;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      color: black;
+      width: 300px;
+      position: relative;
+    }
+
+    .product img {
+      width: 100%;
+      display: block;
+    }
+
+    .price-tag {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: #007BFF;
+      color: white;
+      border-radius: 50%;
+      padding: 8px 12px;
+      font-weight: bold;
+    }
+
+    .discount-tag {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background-color: #ff4d5a;
+      color: white;
+      border-radius: 50%;
+      padding: 8px 12px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">
+      <h2>LUGX</h2>
+    </div>
+    <ul>
+      
+      <li><a href="Ourshop.html">Our Shop</a></li>
+      <li><a href="Aboutus.html">About us</a></li>
+      <li><a href="contact us.html">Contact Us</a></li>
+      <li><a href="sign in.html" class="sign-in">SIGN IN</a></li>
+    </ul>
+  </div>
+
+  <div class="hero">
+    <div class="hero-text">
+      <p>WELCOME TO LUGX</p>
+      <h1>BEST <span>GAMING</span> SITE EVER!</h1>
+      <p>LUGX Gaming is a free Bootstrap 5 HTML CSS website template for your gaming websites. You can download and use this layout for commercial purposes. Please tell your friends about TemplateMo.</p>
+      <div class="search-bar">
+        <input type="text" placeholder="Type Something">
+        <button>SEARCH NOW</button>
+      </div>
+    </div>
+    <div class="product">
+      <img src="images.jpg" alt="Game Character">
+      <div class="price-tag">$22</div>
+      <div class="discount-tag">-40%</div>
+    </div>
+  </div>
+</body>
+<footer style="background:#007bff; color:#fff; padding: 30px 20px; font-family: 'Poppins', sans-serif;">
+  <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px;">
+    
+    <div style="flex: 1 1 200px; min-width: 200px;">
+      <h3 style="margin-bottom: 15px; font-weight: 700;">Quick Links</h3>
+      <ul style="list-style: none; padding: 0; margin: 0;">
+        <li><a href="#" style="color: #e0e0e0; text-decoration: none;">Home</a></li>
+        <li><a href="#" style="color: #e0e0e0; text-decoration: none;">About Us</a></li>
+        <li><a href="#" style="color: #e0e0e0; text-decoration: none;">Services</a></li>
+        <li><a href="#" style="color: #e0e0e0; text-decoration: none;">Contact</a></li>
+      </ul>
+    </div>
+    
+    <div style="flex: 1 1 200px; min-width: 200px;">
+      <h3 style="margin-bottom: 15px; font-weight: 700;">Contact</h3>
+      <p style="margin: 0 0 8px;">Email: <a href="mailto:support@yourdomain.com" style="color:#e0e0e0; text-decoration:none;">anikmaloku09@gmail.com</a></p>
+      <p style="margin: 0 0 8px;">Phone: +383 045549749</p>
+      <p style="margin: 0;">Address: Vushtrri, Kosovo</p>
+    </div>
+    
+    <div style="flex: 1 1 200px; min-width: 200px;">
+      <h3 style="margin-bottom: 15px; font-weight: 700;">Follow Us</h3>
+      <p style="font-size: 24px; margin: 0; letter-spacing: 10px;">
+        <a href="#" style="color:#e0e0e0; text-decoration:none;">👍</a>
+        <a href="#" style="color:#e0e0e0; text-decoration:none; margin-left: 15px;">🐦</a>
+        <a href="#" style="color:#e0e0e0; text-decoration:none; margin-left: 15px;">📸</a>
+      </p>
+    </div>
+    
+  </div>
+  <div style="text-align: center; margin-top: 20px; font-size: 14px; color: #c0c0c0;">
+    &copy; 2025 YourCompany. All rights reserved.
+  </div>
+</footer>
+
+</html>
